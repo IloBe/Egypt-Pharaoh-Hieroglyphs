@@ -43,7 +43,7 @@ flask_wtf==1.2.1       # Plotly basic needs, useful for forms
 # typically kept in a separate `dev_requirements.txt`, simplyfication by now
 # pytest==9.0.3 - often not resolvable with ecosystem pins used by Dash
 #          testing stacks and can trigger “package versions caused conflicts”.
-pytest==8.3.5
+pytest==9.0.3
 pytest-mock==3.14.1
 pytest-xdist==3.6.1
 urllib3>=2.5.0 # not directly required, pinned by Snyk to avoid a vulnerability
